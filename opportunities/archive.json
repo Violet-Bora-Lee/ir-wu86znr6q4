@@ -3736,14 +3736,12 @@
       "apply": "인사리크루트 공고에서 연장 마감 정확 시각·지원 방법을 본인이 확인하고 12-12 전 지원 판단(dhjoo@kosta.or.kr 이메일 경로). 이번 실행 신청 없음",
       "official_url": "https://m.saramin.co.kr/job-search/view?rec_idx=55271884",
       "id": "https://m.saramin.co.kr/job-search/view?rec_idx=55271884",
-      "priority": "높음",
+      "priority": "조건부",
       "legal_note": "",
       "documents": "공식 공고의 제출서류 확인 필요",
       "deadline_iso": "2026-12-12",
       "source": "SMES 28개 시스템 선별 검토 · 공식 원문",
-      "updated_at": "2026-11-14T11:01:12.890913+09:00",
-      "track": "ax",
-      "role": "강사·전문가"
+      "updated_at": "2026-11-14T11:01:12.890913+09:00"
     },
     {
       "title": "2026 클라우드·데이터 진흥주간 — 코엑스(12-14~16) 사전등록 · 2027 사업 방향 세션 집중",
@@ -4024,6 +4022,25 @@
       "updated_at": "2026-10-27T13:05:30+09:00"
     },
     {
+      "title": "2027년 중소기업 인재 키움 플러스 훈련사업(인키플) — AI융합형 훈련과정 공급 훈련기관 공모",
+      "organization": "www.hrdkorea.or.kr",
+      "eligibility_timing": "조건부/확인 필요",
+      "fit": "개별 신청 자격 확인 필요",
+      "benefits": "선정 훈련기관 연중 상시 과정 심사, 기업 납부 훈련비 90~95% 지원 수요 기반",
+      "deadline": "2027-01-04(월) 16:00 (이메일 제출, 공고일~기한)",
+      "apply": "공식 공고의 접수 안내 확인",
+      "official_url": "https://www.hrdkorea.or.kr/3/1/1?k=56305",
+      "id": "https://www.hrdkorea.or.kr/3/1/1?k=56305",
+      "priority": "높음",
+      "legal_note": "",
+      "documents": "공식 공고의 제출서류 확인 필요",
+      "deadline_iso": "2027-01-04",
+      "source": "AX·AI 공급기업 우선 모니터 · 공식 원문",
+      "updated_at": "2026-12-24",
+      "track": "ax",
+      "role": "공급·수행"
+    },
+    {
       "title": "2027년 AX실증밸리조성(R&D) 사업 신규지원 대상과제 — 도시·생활혁신 AX·자율주행 모빌리티 AX (전산접수 12-17 시작)",
       "organization": "과학기술정보통신부 · 인공지능산업융합사업단 (공고 제2026-1135호)",
       "eligibility_timing": "조건부/확인 필요",
@@ -4039,6 +4056,25 @@
       "deadline_iso": "2027-01-06",
       "source": "과학기술정보통신부 공고 제2026-1135호 IRIS 사업공고 원문(공고일 2026-12-07, 전산접수 12-17~01-06 17시, 지정공모 4·자유공모 5) + 기업마당 PBLN_000000000128296 본문 교차확인. 2026-12-13 IRIS 원문 직접 확인",
       "updated_at": "2026-12-13T09:03:06+09:00"
+    },
+    {
+      "title": "2027년 디지털 원격훈련 아카이브(HRD 아카이브) 운영기관 모집",
+      "organization": "www.hrdkorea.or.kr",
+      "eligibility_timing": "조건부/확인 필요",
+      "fit": "개별 신청 자격 확인 필요",
+      "benefits": "1인당 14만원×지원율(90%) 아카이브 운영, 약 23만 명 지원 규모",
+      "deadline": "2027-01-06(수) 18:00 (우편+이메일 모두 도착분)",
+      "apply": "공식 공고의 접수 안내 확인",
+      "official_url": "https://www.hrdkorea.or.kr/3/1/1?k=56304",
+      "id": "https://www.hrdkorea.or.kr/3/1/1?k=56304",
+      "priority": "높음",
+      "legal_note": "",
+      "documents": "공식 공고의 제출서류 확인 필요",
+      "deadline_iso": "2027-01-06",
+      "source": "AX·AI 공급기업 우선 모니터 · 공식 원문",
+      "updated_at": "2026-12-24",
+      "track": "ax",
+      "role": "공급·수행"
     },
     {
       "title": "「AI Co-Scientist Challenge Korea 2027」 AI 활용 과학기술 경진대회 — Track2 도메인 특화 AI Agent 개발 트랙",
@@ -4084,12 +4120,14 @@
       "apply": "캠틱종합기술원 방문 접수(온라인 접수 불가, 전북 전주). 문의 캠틱 박치용 팀장 063-219-0331",
       "official_url": "https://www.camtic.or.kr/camtic/news/view.do?boardArticleId=50116&category=business",
       "id": "https://www.camtic.or.kr/camtic/news/view.do?boardArticleId=50116&category=business",
-      "priority": "조건부",
+      "priority": "높음",
       "legal_note": "컨소시엄 구성 요건(수요기업·기술 공급기업·연구기관 자격, 1인기업 참여 가능 여부)은 첨부 공고문에서 미확인 — 방문 접수 전 원문 확인 필수. NIPA 공지(12-14)와 캠틱 원문(모집기간 2026-11-30~2027-01-08) 동일 사업.",
       "documents": "첨부 모집공고·관련서식(캠틱 공지 첨부 HWP/ZIP) — 컨소시엄 구성원별 자격·제출서류는 공고문 원문 확인 필요",
       "deadline_iso": "2027-01-08",
       "source": "NIPA 공지 17032(2026-12-14) + 캠틱종합기술원 모집공고 원문",
-      "updated_at": "2026-12-15T09:03:31+09:00"
+      "updated_at": "2026-12-15T09:03:31+09:00",
+      "track": "ax",
+      "role": "공급·수행"
     },
     {
       "title": "2027년 ICT 학점연계 프로젝트 인턴십 — 연수업체 모집(1인 창조기업 자격 명시)",
